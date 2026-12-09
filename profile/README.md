@@ -7,7 +7,7 @@ The engine ships with the app, your projects stay folders on your computer, and 
 
 </div>
 
-**Get it.** The first public release will appear in [getoverdesk/overdesk › Releases](https://github.com/getoverdesk/overdesk/releases). Overdesk is in private testing for now.
+**Get it.** Download it from [getoverdesk.com/download](https://getoverdesk.com/download) or [getoverdesk/overdesk › Releases](https://github.com/getoverdesk/overdesk/releases/latest).
 
 **Talk to us.** [Report a bug](https://github.com/getoverdesk/overdesk/issues/new?template=bug_report.yml), [suggest an idea](https://github.com/getoverdesk/overdesk/issues/new?template=feature_request.yml) or [ask a question](https://github.com/getoverdesk/overdesk/discussions), in English or in French.
 
