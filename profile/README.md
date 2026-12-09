@@ -15,4 +15,4 @@ The engine ships with the app, your projects stay folders on your computer, and 
 
 **Write to us.** [contact@getoverdesk.com](mailto:contact@getoverdesk.com) · [support@getoverdesk.com](mailto:support@getoverdesk.com) · [security@getoverdesk.com](mailto:security@getoverdesk.com)
 
-**Follow.** [Website](https://getoverdesk.github.io) · [Bluesky](https://bsky.app/profile/getoverdesk.bsky.social) · [Mastodon](https://fediscience.org/@getoverdesk) · [X](https://x.com/getoverdesk) · [LinkedIn](https://www.linkedin.com/company/getoverdesk) · [YouTube](https://www.youtube.com/@getoverdesk)
+**Follow.** [Website](https://getoverdesk.com) · [Bluesky](https://bsky.app/profile/getoverdesk.bsky.social) · [Mastodon](https://fediscience.org/@getoverdesk) · [X](https://x.com/getoverdesk) · [LinkedIn](https://www.linkedin.com/company/getoverdesk) · [YouTube](https://www.youtube.com/@getoverdesk)
